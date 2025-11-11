@@ -1,4 +1,4 @@
-const API_URL = "http://18.216.157.115:5000/api/auth";
+const API_URL = "http://3.138.136.160.115:5000/api/auth";
 
 export interface LoginResponse {
   token?: string;

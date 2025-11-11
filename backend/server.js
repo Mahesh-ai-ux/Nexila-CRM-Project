@@ -16,7 +16,7 @@ app.use(express.json());
 connectDB(process.env.MONGO_URI);
 
 app.use(cors({
-  origin: 'http://18.216.157.115:5173', // your frontend public IP
+  origin: 'http://3.138.136.160.115:5173', // your frontend public IP
   credentials: true
 }));
 

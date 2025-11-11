@@ -1,7 +1,7 @@
 // src/api/leadsApi.ts
 import axios from "axios";
 
-const API_URL = "http://18.216.157.115:5000/api/leads"; // change if backend URL differs
+const API_URL = "http://3.138.136.160.115:5000/api/leads"; // change if backend URL differs
 
 export const createLead = async (data: any) => {
   const token = localStorage.getItem("token"); // if you use auth
